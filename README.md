@@ -46,7 +46,7 @@ Education:
   B.Tech Robotics & Artificial Intelligence, KJSCE (2027)
 
 Achievements:
-  - 🏆 4× National Level Hackathon Winner
+  - 🏆 5× National Level Hackathon Winner
   - 📜 Holder of 5 UK Patents
   - 📖 Co-author of 4 IEEE Research Papers
   - ☁️ Google Cloud Ultimate Champion (Top 3)
